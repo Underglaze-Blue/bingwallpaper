@@ -1,5 +1,7 @@
 ## 2026-12
-[![© Stefan Christmann/Nature Picture Library](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&w=1000)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![© Vincent Grafhorst/Minden Pictures](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1200.jpg&w=1000)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1200.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-Today: [© Stefan Christmann/Nature Picture Library](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-  
+Today: [© Vincent Grafhorst/Minden Pictures](https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1200.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+  |      |      |      |
+| :----: | :----: | :----: |
+| ![帝企鹅，毛德皇后地，南极洲](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/> 帝企鹅，毛德皇后地，南极洲 <br/> 2026-12-01  [download 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
